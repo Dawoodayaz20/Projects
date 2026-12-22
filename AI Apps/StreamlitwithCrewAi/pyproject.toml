@@ -1,0 +1,21 @@
+[project]
+name = "my-strlit-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Dawood Ayaz", email = "dawoodayaz18@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "crewai>=0.102.0",
+    "litellm>=1.60.2",
+    "streamlit>=1.42.2",
+]
+
+[project.scripts]
+my-strlit-app = "my_strlit_app.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
